@@ -1,0 +1,48 @@
+/* Стили для дополнительных уроков модуля */
+.lesson-body {
+    font-size: 1.05em;
+    line-height: 1.6;
+}
+
+.lesson-body h3 {
+    color: #1e5799;
+    margin: 20px 0 10px;
+}
+
+.lesson-body ol, .lesson-body ul {
+    margin: 15px 0 15px 25px;
+}
+
+.lesson-body li {
+    margin: 8px 0;
+}
+
+.tip-box {
+    background: #e8f0fe;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 20px 0;
+    border-left: 4px solid #ffd700;
+}
+
+.exercise-box {
+    background: #e6f7e6;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 20px 0;
+    border-left: 4px solid #28a745;
+}
+
+.warning-box {
+    background: #ffe6e6;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 20px 0;
+    border-left: 4px solid #dc3545;
+    font-weight: bold;
+}
+
+.module-lesson-card {
+    background: #f0f8ff;
+    border: 2px solid #ffd700;
+}
